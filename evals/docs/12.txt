@@ -1,0 +1,13 @@
+HOPITAL DE LA RIVE-NORD / NORTH SHORE HOSPITAL
+DEMANDE DE CONSULTATION / CONSULTATION REQUEST
+
+Date (AAAA-MM-JJ / YYYY-MM-DD): 2026-04-15
+Nom du patient / Patient name: Thibault Gagnon-Roy
+Date de naissance / Date of birth: 1966-09-02
+Carte Sante / Health card: 9999-135-776
+
+Specialite / Specialty: Rheumatology
+Motif / Reason: Symmetric small joint swelling, positive RF
+Priorite / Priority: [ ] Non urgent / Routine   [X] Urgent / Urgent
+
+Medecin referent / Referring physician: Dre Camille Beaulieu

@@ -1,0 +1,11 @@
+NORTHGATE WALK-IN CLINIC          CONSULTATION REQUEST
+
+Consult to:   Gastroenterology             Date: 14 Jan 2026
+Patient:      Rafael Montenegro            Age: 47
+DOB:          ____________
+Health card:  9999-110-928
+
+Reason:       Iron deficiency anemia, needs endoscopy
+Priority:     (X) routine   ( ) urgent   ( ) emergent
+
+Requested by: Gwen Abernathy, NP

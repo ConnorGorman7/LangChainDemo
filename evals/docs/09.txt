@@ -1,0 +1,14 @@
+REFERRAL TO SPECIALIST
+
+Date: 2026-02-25
+Specialty requested: Dermatology
+Urgency: [X] Routine  [ ] Urgent  [ ] Emergent
+
+Patient name: Annika Solberg
+Date of birth: 1988-05-09
+Health card no.: 9999-907-813
+
+Reason for referral: Changing pigmented lesion on left calf
+Current medications: none
+
+Referring provider: Dr. Hannah Lindqvist, MD

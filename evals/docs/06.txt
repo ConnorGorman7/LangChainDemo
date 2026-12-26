@@ -1,0 +1,15 @@
+LAKESHORE GENERAL HOSPITAL                         MRI / CT REQUISITION
+Fax: 555-0142                                      Date of request: 2026-03-20
+
+PATIENT
+Name: Iwasaki, Kenji              DOB: 1990-12-05
+Health Card #: 9999-609-341               Phone: 555-0151
+
+EXAM REQUESTED     [X] MRI   [X] CT
+Body part: Right shoulder
+Contrast:  [ ] Yes   [X] No
+Priority:  [ ] Routine   [X] Urgent   [ ] Emergent
+
+Clinical indication: Recurrent anterior dislocation
+
+Ordering physician: Dr. Mei Castellano, MD   Signature: on file

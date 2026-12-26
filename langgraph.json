@@ -1,0 +1,5 @@
+{
+  "dependencies": ["."],
+  "graphs": { "referral_idp": "./idp_agent/graph.py:graph" },
+  "env": ".env"
+}

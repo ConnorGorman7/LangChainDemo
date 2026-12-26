@@ -1,0 +1,11 @@
+CEDAR STREET PHARMACY             FAX: PRESCRIPTION RENEWAL REQUEST
+
+Date: 2026-02-09
+To: Dr. Hannah Lindqvist
+Patient: Desmond Okafor     DOB: 1953-10-17
+
+Please authorize renewal:
+  metoprolol 50 mg, 1 tab BID, qty 180
+  [ ] Approved    [ ] Denied    Refills: ____
+
+Pharmacist: T. Nguyen, RPh

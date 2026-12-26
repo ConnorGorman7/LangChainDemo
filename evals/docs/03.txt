@@ -1,0 +1,14 @@
+CHILDREN'S IMAGING CENTRE            REQUISITION FOR MRI
+
+Child's name: Saoirse Delacroix-Ng          Sex: F
+Born: March 14, 2017                        OHIP: 9999-306-559 AB
+Parent/guardian: Helene Delacroix (DOB April 2, 1985)   Tel 555-0119
+
+[X] MRI  [ ] CT       Area: Brain
+Gadolinium contrast   [ ] yes  [X] no
+Reason: Recurrent morning headaches with vomiting
+Sedation may be needed.
+
+Priority: [ ] routine  [X] urgent  [ ] emergent
+
+Requested by: Dr. Lionel Achebe, FRCPC       January 19, 2026

@@ -1,0 +1,15 @@
+RIVERBEND REGIONAL - DIAGNOSTIC IMAGING REFERRAL
+All dates DD/MM/YYYY
+
+Referral date: 05/03/2026
+Patient surname: OYELARAN      Given name: TUNDE
+Patient (full): Tunde Oyelaran
+Date of birth: 09/11/1974      HCN: 9999-204-176
+
+Modality:   ( ) MRI   (X) CT
+Region:     Abdomen and pelvis
+IV contrast: (X) Yes  ( ) No
+Urgency:    ( ) Routine  (X) Urgent  ( ) Emergent
+Indication: Unexplained weight loss, rule out malignancy
+
+Referring clinician: Dr. Priya Raman

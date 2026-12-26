@@ -1,0 +1,15 @@
+LAKESHORE GENERAL HOSPITAL                         MRI / CT REQUISITION
+Fax: 555-0142                                      Date of request: 2026-04-02
+
+PATIENT
+Name: Bergstrom, Nils             DOB: 1987-02-30
+Health Card #: 9999-408-728               Phone: 555-0183
+
+EXAM REQUESTED     [X] MRI   [ ] CT
+Body part: Lumbar spine
+Contrast:  [ ] Yes   [X] No
+Priority:  [X] Routine   [ ] Urgent   [ ] Emergent
+
+Clinical indication: Left-sided sciatica for eight months
+
+Ordering physician: Dr. Anton Reyes, MD      Signature: on file

@@ -1,0 +1,27 @@
+[project]
+name = "referral-idp-agent"
+version = "0.1.0"
+description = "Hospital referral document processing as a LangGraph agent with LangSmith evals"
+requires-python = ">=3.11"
+dependencies = [
+    "langgraph>=1.3,<2",
+    "langchain>=1.7,<2",
+    "langchain-anthropic>=1.9,<2",
+    "langsmith>=0.18,<1",
+    "pydantic>=2.10,<3",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "langgraph-cli[inmem]>=0.5"]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["idp_agent", "evals"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

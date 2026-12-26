@@ -1,0 +1,14 @@
+REFERRAL TO SPECIALIST
+
+Date: 2026-01-08
+Specialty requested: Cardiology
+Urgency: [ ] Routine  [X] Urgent  [ ] Emergent
+
+Patient name: Desmond Okafor
+Date of birth: 1953-10-17
+Health card no.: 9999-805-634 MC
+
+Reason for referral: New atrial fibrillation with exertional dyspnea
+Current medications: metoprolol, apixaban
+
+Referring provider: Dr. Hannah Lindqvist, MD

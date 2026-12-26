@@ -1,0 +1,13 @@
+~~ RECEIVED  FAX 0142  P 01/01 ~~ . . '
+R1VERBEND  REG10NAL   D1AGNOSTIC  lMAGING      .  ,
+-------- - - ---   -
+Patient  :  Farida Haddadi       ;    D.O.B .   22 Aug 1956
+Health  card :   9999-501-183 ZR
+' .                                             ,
+Exam :   [ ]  MRI     [X]  CT       Part :   Chest
+Contrast :  [X] Yes   [ ] No       ~
+lndication :   Follow-up of 9 mm right upper lobe nodule
+Urgency :  [X] Routine   [ ] Urgent    . '
+.   . -
+Ref'd by :  Dr. Callum Whyte        Date :  17 Dec 2025
+~~ END OF TRANSM1SSION ~~

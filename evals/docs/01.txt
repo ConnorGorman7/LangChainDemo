@@ -1,0 +1,15 @@
+LAKESHORE GENERAL HOSPITAL                         MRI / CT REQUISITION
+Fax: 555-0142                                      Date of request: 2026-02-11
+
+PATIENT
+Name: Whitlock, Marguerite        DOB: 1961-07-23
+Health Card #: 9999-102-313 KT               Phone: 555-0177
+
+EXAM REQUESTED     [X] MRI   [ ] CT
+Body part: Left knee
+Contrast:  [ ] Yes   [X] No
+Priority:  [X] Routine   [ ] Urgent   [ ] Emergent
+
+Clinical indication: Medial joint line pain, suspected meniscal tear
+
+Ordering physician: Dr. Anton Reyes, MD      Signature: on file

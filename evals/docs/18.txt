@@ -1,0 +1,12 @@
+LAKESHORE GENERAL HOSPITAL - DIAGNOSTIC IMAGING
+FINAL REPORT
+
+Patient: Gerald Pinkerton     DOB: 1959-02-14     HCN: 9999-192-835
+Exam: MRI lumbar spine without contrast     Exam date: 2026-01-27
+Referring physician: Dr. Anton Reyes
+
+Clinical history: Low back pain
+Findings: Mild disc desiccation at L4-L5. No canal stenosis.
+Impression: Mild degenerative change. No urgent finding.
+
+Reported by: Dr. Sunita Bhatt, Radiology

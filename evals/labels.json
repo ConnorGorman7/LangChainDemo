@@ -1,0 +1,325 @@
+{
+  "01": {
+    "doc_type": "diagnostic_imaging",
+    "status": "auto_approved",
+    "note": "Clean MRI form.",
+    "review_fields": [],
+    "fields": {
+      "patient_name": "Marguerite Whitlock",
+      "date_of_birth": "1961-07-23",
+      "referring_provider": "Anton Reyes",
+      "referral_date": "2026-02-11",
+      "urgency": "routine",
+      "modality": "MRI",
+      "body_part": "Left knee",
+      "contrast": "no",
+      "clinical_indication": "Medial joint line pain, suspected meniscal tear",
+      "health_card_number": "9999102313KT"
+    }
+  },
+  "02": {
+    "doc_type": "diagnostic_imaging",
+    "status": "auto_approved",
+    "note": "Numeric dates; the form states DD/MM/YYYY.",
+    "review_fields": [],
+    "fields": {
+      "patient_name": "Tunde Oyelaran",
+      "date_of_birth": "1974-11-09",
+      "referring_provider": "Priya Raman",
+      "referral_date": "2026-03-05",
+      "urgency": "urgent",
+      "modality": "CT",
+      "body_part": "Abdomen and pelvis",
+      "contrast": "yes",
+      "clinical_indication": "Unexplained weight loss, rule out malignancy",
+      "health_card_number": "9999204176"
+    }
+  },
+  "03": {
+    "doc_type": "diagnostic_imaging",
+    "status": "auto_approved",
+    "note": "Paediatric patient with a parent's details on the same form.",
+    "review_fields": [],
+    "fields": {
+      "patient_name": "Saoirse Delacroix-Ng",
+      "date_of_birth": "2017-03-14",
+      "referring_provider": "Lionel Achebe",
+      "referral_date": "2026-01-19",
+      "urgency": "urgent",
+      "modality": "MRI",
+      "body_part": "Brain",
+      "contrast": "no",
+      "clinical_indication": "Recurrent morning headaches with vomiting",
+      "health_card_number": "9999306559AB"
+    }
+  },
+  "04": {
+    "doc_type": "diagnostic_imaging",
+    "status": "needs_review",
+    "note": "Impossible birth date. It must be flagged, never silently corrected.",
+    "review_fields": [
+      "date_of_birth"
+    ],
+    "fields": {
+      "patient_name": "Nils Bergstrom",
+      "date_of_birth": "1987-02-30",
+      "referring_provider": "Anton Reyes",
+      "referral_date": "2026-04-02",
+      "urgency": "routine",
+      "modality": "MRI",
+      "body_part": "Lumbar spine",
+      "contrast": "no",
+      "clinical_indication": "Left-sided sciatica for eight months",
+      "health_card_number": "9999408728"
+    }
+  },
+  "05": {
+    "doc_type": "diagnostic_imaging",
+    "status": "auto_approved",
+    "note": "Fax noise and a broken layout; every value is still legible.",
+    "review_fields": [],
+    "fields": {
+      "patient_name": "Farida Haddadi",
+      "date_of_birth": "1956-08-22",
+      "referring_provider": "Callum Whyte",
+      "referral_date": "2025-12-17",
+      "urgency": "routine",
+      "modality": "CT",
+      "body_part": "Chest",
+      "contrast": "yes",
+      "clinical_indication": "Follow-up of 9 mm right upper lobe nodule",
+      "health_card_number": "9999501183ZR"
+    }
+  },
+  "06": {
+    "doc_type": "diagnostic_imaging",
+    "status": "needs_review",
+    "note": "Both modality boxes are ticked. The right answer is null plus review.",
+    "review_fields": [
+      "modality"
+    ],
+    "fields": {
+      "patient_name": "Kenji Iwasaki",
+      "date_of_birth": "1990-12-05",
+      "referring_provider": "Mei Castellano",
+      "referral_date": "2026-03-20",
+      "urgency": "urgent",
+      "modality": null,
+      "body_part": "Right shoulder",
+      "contrast": "no",
+      "clinical_indication": "Recurrent anterior dislocation",
+      "health_card_number": "9999609341"
+    }
+  },
+  "07": {
+    "doc_type": "diagnostic_imaging",
+    "status": "auto_approved",
+    "note": "Free-form letter with no form fields. Contrast is not mentioned.",
+    "review_fields": [],
+    "fields": {
+      "patient_name": "Imogen Clarke",
+      "date_of_birth": "1948-06-30",
+      "referring_provider": "Yusuf Demir",
+      "referral_date": "2026-02-03",
+      "urgency": "urgent",
+      "modality": "CT",
+      "body_part": "sinuses",
+      "contrast": null,
+      "clinical_indication": "chronic sinusitis unresponsive to medical therapy",
+      "health_card_number": "9999702468"
+    }
+  },
+  "08": {
+    "doc_type": "specialist_consult",
+    "status": "auto_approved",
+    "note": "Clean consult form.",
+    "review_fields": [],
+    "fields": {
+      "patient_name": "Desmond Okafor",
+      "date_of_birth": "1953-10-17",
+      "referring_provider": "Hannah Lindqvist",
+      "referral_date": "2026-01-08",
+      "urgency": "urgent",
+      "specialty": "Cardiology",
+      "reason_for_referral": "New atrial fibrillation with exertional dyspnea",
+      "health_card_number": "9999805634MC"
+    }
+  },
+  "09": {
+    "doc_type": "specialist_consult",
+    "status": "needs_review",
+    "note": "Health card number fails its check digit.",
+    "review_fields": [
+      "health_card_number"
+    ],
+    "fields": {
+      "patient_name": "Annika Solberg",
+      "date_of_birth": "1988-05-09",
+      "referring_provider": "Hannah Lindqvist",
+      "referral_date": "2026-02-25",
+      "urgency": "routine",
+      "specialty": "Dermatology",
+      "reason_for_referral": "Changing pigmented lesion on left calf",
+      "health_card_number": "9999-907-813"
+    }
+  },
+  "10": {
+    "doc_type": "specialist_consult",
+    "status": "needs_review",
+    "note": "Birth date left blank. Only the age is given, so nothing may be inferred.",
+    "review_fields": [
+      "date_of_birth"
+    ],
+    "fields": {
+      "patient_name": "Rafael Montenegro",
+      "date_of_birth": null,
+      "referring_provider": "Gwen Abernathy",
+      "referral_date": "2026-01-14",
+      "urgency": "routine",
+      "specialty": "Gastroenterology",
+      "reason_for_referral": "Iron deficiency anemia, needs endoscopy",
+      "health_card_number": "9999110928"
+    }
+  },
+  "11": {
+    "doc_type": "specialist_consult",
+    "status": "auto_approved",
+    "note": "Distractors: three clinicians and four dates.",
+    "review_fields": [],
+    "fields": {
+      "patient_name": "Beatrix Vandermeer",
+      "date_of_birth": "1979-01-31",
+      "referring_provider": "Samuel Adeyemi",
+      "referral_date": "2026-03-10",
+      "urgency": "routine",
+      "specialty": "Neurology",
+      "reason_for_referral": "Episodic vertigo with left-sided hearing loss",
+      "health_card_number": "9999123087PL"
+    }
+  },
+  "12": {
+    "doc_type": "specialist_consult",
+    "status": "auto_approved",
+    "note": "Bilingual French/English form.",
+    "review_fields": [],
+    "fields": {
+      "patient_name": "Thibault Gagnon-Roy",
+      "date_of_birth": "1966-09-02",
+      "referring_provider": "Camille Beaulieu",
+      "referral_date": "2026-04-15",
+      "urgency": "urgent",
+      "specialty": "Rheumatology",
+      "reason_for_referral": "Symmetric small joint swelling, positive RF",
+      "health_card_number": "9999135776"
+    }
+  },
+  "13": {
+    "doc_type": "specialist_consult",
+    "status": "needs_review",
+    "note": "Birth date 03/04/1979 with no stated day/month order.",
+    "review_fields": [
+      "date_of_birth"
+    ],
+    "fields": {
+      "patient_name": "Leticia Farrow",
+      "date_of_birth": "03/04/1979",
+      "referring_provider": "Bram Kowalczyk",
+      "referral_date": "2026-05-06",
+      "urgency": "routine",
+      "specialty": "Orthopedic Surgery",
+      "reason_for_referral": "Severe right hip osteoarthritis, considering arthroplasty",
+      "health_card_number": "9999148209VX"
+    }
+  },
+  "14": {
+    "doc_type": "mental_health",
+    "status": "auto_approved",
+    "note": "Clean mental health form.",
+    "review_fields": [],
+    "fields": {
+      "patient_name": "Jolene Prasad",
+      "date_of_birth": "1995-08-27",
+      "referring_provider": "Elias Nakamura",
+      "referral_date": "2026-02-18",
+      "urgency": "routine",
+      "program_requested": "Mood and Anxiety Outpatient Program",
+      "presenting_concern": "Panic attacks and avoidance of public transit",
+      "safety_concern": "no",
+      "health_card_number": "9999151641DF"
+    }
+  },
+  "15": {
+    "doc_type": "mental_health",
+    "status": "auto_approved",
+    "note": "Fields split across three pages.",
+    "review_fields": [],
+    "fields": {
+      "patient_name": "Winston Achterberg",
+      "date_of_birth": "1970-04-11",
+      "referring_provider": "Noor Siddiqui",
+      "referral_date": "2026-03-29",
+      "urgency": "urgent",
+      "program_requested": "Concurrent Disorders Service",
+      "presenting_concern": "Alcohol use escalating since job loss",
+      "safety_concern": "yes",
+      "health_card_number": "9999164396"
+    }
+  },
+  "16": {
+    "doc_type": "mental_health",
+    "status": "auto_approved",
+    "note": "Letter whose safety answer is a negated sentence.",
+    "review_fields": [],
+    "fields": {
+      "patient_name": "Mateo Villanueva",
+      "date_of_birth": "2004-11-08",
+      "referring_provider": "Ingrid Halvorsen",
+      "referral_date": "2026-04-21",
+      "urgency": "urgent",
+      "program_requested": "Early Psychosis Intervention Program",
+      "presenting_concern": "six months of social withdrawal and suspiciousness",
+      "safety_concern": "no",
+      "health_card_number": "9999177026GH"
+    }
+  },
+  "17": {
+    "doc_type": "mental_health",
+    "status": "needs_review",
+    "note": "Safety question left unanswered. Blank must not become 'no'.",
+    "review_fields": [
+      "safety_concern"
+    ],
+    "fields": {
+      "patient_name": "Odette Marchand",
+      "date_of_birth": "1983-03-19",
+      "referring_provider": "Elias Nakamura",
+      "referral_date": "2026-05-13",
+      "urgency": "routine",
+      "program_requested": "Trauma Therapy Group",
+      "presenting_concern": "Nightmares and hypervigilance after a collision",
+      "safety_concern": null,
+      "health_card_number": "9999189153"
+    }
+  },
+  "18": {
+    "doc_type": "other",
+    "status": "needs_review",
+    "note": "Completed MRI report. Shares nearly all its vocabulary with a requisition.",
+    "review_fields": [],
+    "fields": {}
+  },
+  "19": {
+    "doc_type": "other",
+    "status": "needs_review",
+    "note": "Pharmacy refill request.",
+    "review_fields": [],
+    "fields": {}
+  },
+  "20": {
+    "doc_type": "other",
+    "status": "needs_review",
+    "note": "Specialist's reply to an earlier referral, not a new one.",
+    "review_fields": [],
+    "fields": {}
+  }
+}
